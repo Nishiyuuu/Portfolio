@@ -4,7 +4,7 @@ import ExternalLink from './ExternalLink.jsx';
 export default function Hero({ t }) {
   return (
     <section className="hero container" id="top">
-      <img className="avatar" src={asset('avatar.png')} width="150" height="150" alt="Vladyslav Bychkovskyi" />
+      <img className="avatar" src={asset('avatar.jpg')} width="150" height="150" alt="Vladyslav Bychkovskyi" />
       <h1>Vladyslav Bychkovskyi</h1>
       <p className="role">Frontend Developer</p>
       <p className="intro">{t.hero.intro}</p>

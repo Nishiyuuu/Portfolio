@@ -23,7 +23,7 @@ describe('translations', () => {
 
 describe('files used by the site', () => {
   const files = [
-    'avatar.png',
+    'avatar.jpg',
     'cv.pdf',
     ...medScreens.map((screen) => screen.file),
     ...skills.map((skill) => skill.icon),
