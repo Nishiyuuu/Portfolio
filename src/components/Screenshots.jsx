@@ -1,11 +1,11 @@
 import { useState } from 'react';
-import { asset, medScreens } from '../data.js';
+import { asset } from '../data.js';
 
 // One large screenshot and a row of buttons to switch between them.
-export default function Screenshots({ t }) {
-  const [activeId, setActiveId] = useState(medScreens[0].id);
-  const active = medScreens.find((screen) => screen.id === activeId);
-  const texts = t.projects.med;
+// `screens` is a list of { id, file }, `texts` has title, screens, chooseScreen and screensNote.
+export default function Screenshots({ screens, texts }) {
+  const [activeId, setActiveId] = useState(screens[0].id);
+  const active = screens.find((screen) => screen.id === activeId);
 
   return (
     <figure className="screens">
@@ -13,7 +13,7 @@ export default function Screenshots({ t }) {
         <img src={asset(active.file)} width="1280" height="800" alt={`${texts.title}: ${texts.screens[active.id]}`} />
       </a>
       <div className="screen-tabs" role="group" aria-label={texts.chooseScreen}>
-        {medScreens.map((screen) => (
+        {screens.map((screen) => (
           <button
             key={screen.id}
             type="button"

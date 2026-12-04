@@ -1,6 +1,6 @@
 import { existsSync, readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { certificates, medScreens, skills } from '../src/data.js';
+import { certificates, medScreens, repoHealthScreens, skills } from '../src/data.js';
 import { languages, pickLanguage, translations } from '../src/i18n/index.js';
 
 // Lists every key path, for example "hero.cv" or "projects.med.features.0".
@@ -26,6 +26,7 @@ describe('files used by the site', () => {
     'avatar.jpg',
     'cv.pdf',
     ...medScreens.map((screen) => screen.file),
+    ...repoHealthScreens.map((screen) => screen.file),
     ...skills.map((skill) => skill.icon),
     ...certificates.map((certificate) => certificate.file),
   ];

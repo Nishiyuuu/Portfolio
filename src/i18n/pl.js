@@ -30,6 +30,26 @@ export default {
         login: 'Logowanie',
       },
     },
+    repoHealth: {
+      title: 'Repo Health',
+      summary:
+        'Serwis webowy, który ocenia publiczne repozytoria konta GitHub w skali od 0 do 100 i wyjaśnia każdy punkt: która reguła go dała, na jakiej podstawie i co zmienić. Korzysta tylko z drzewa plików i metadanych repozytorium, nigdy nie czyta kodu.',
+      features: [
+        'Pięć kategorii (dokumentacja, CI, testy, aktywność, porządek) i 15 reguł w wersjonowanej metodzie',
+        'Praca w limitach API GitHuba: ETag, budżet zapytań i kolejka zadań w PostgreSQL, która czeka na odnowienie limitu',
+        'Postęp na żywo przez Server-Sent Events, historia ocen i lista rzeczy do poprawy w pierwszej kolejności',
+        'Zapisane dane można usunąć po udowodnieniu własności konta publicznym repozytorium',
+        'Setki testów automatycznych, testy dostępności, testy w przeglądarce i kontrole bezpieczeństwa w CI',
+      ],
+      screensNote: 'Na zrzutach ekranu jest zmyślone konto demonstracyjne.',
+      chooseScreen: 'Wybierz zrzut ekranu',
+      screens: {
+        home: 'Strona startowa',
+        result: 'Wynik',
+        repository: 'Jedno repozytorium',
+        dark: 'Ciemny motyw',
+      },
+    },
     portfolio: {
       title: 'To portfolio',
       summary:

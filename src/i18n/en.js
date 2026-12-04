@@ -30,6 +30,26 @@ export default {
         login: 'Sign-in',
       },
     },
+    repoHealth: {
+      title: 'Repo Health',
+      summary:
+        'A web service that scores the public repositories of a GitHub account from 0 to 100 and explains every point: which rule gave it, on what evidence and what to change. It uses only the file tree and repository metadata and never reads code.',
+      features: [
+        'Five categories (documentation, CI, tests, activity, hygiene) and 15 rules in a versioned method',
+        'Works within the GitHub API limits: ETag, a request budget and a job queue in PostgreSQL that waits for the limit to reset',
+        'Live progress over Server-Sent Events, history of scores and a list of what to fix first',
+        'Stored data can be deleted after the owner proves ownership with a public repository',
+        'Hundreds of automated tests, accessibility checks, browser tests and security checks in CI',
+      ],
+      screensNote: 'The screenshots show a made-up demo account.',
+      chooseScreen: 'Choose a screenshot',
+      screens: {
+        home: 'Start page',
+        result: 'Result',
+        repository: 'One repository',
+        dark: 'Dark theme',
+      },
+    },
     portfolio: {
       title: 'This portfolio',
       summary:

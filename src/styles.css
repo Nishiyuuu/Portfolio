@@ -251,6 +251,10 @@ p {
   align-items: start;
 }
 
+.featured + .featured {
+  margin-top: 1.5rem;
+}
+
 .screens {
   margin: 0;
 }

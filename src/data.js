@@ -7,6 +7,7 @@ export const links = {
   telegram: 'https://t.me/Nishiyyu',
   medSystemCode: 'https://github.com/Nishiyuuu/med_system',
   portfolioCode: 'https://github.com/Nishiyuuu/Portfolio',
+  repoHealthCode: 'https://github.com/Nishiyuuu/repo-health',
 };
 
 // Files from the public/ folder need the base path in front of them.
@@ -17,6 +18,26 @@ export const medScreens = [
   { id: 'appointments', file: 'screens/med-appointments.webp' },
   { id: 'chart', file: 'screens/med-chart.webp' },
   { id: 'login', file: 'screens/med-login.webp' },
+];
+
+export const repoHealthScreens = [
+  { id: 'home', file: 'screens/rh-home.webp' },
+  { id: 'result', file: 'screens/rh-result.webp' },
+  { id: 'repository', file: 'screens/rh-repository.webp' },
+  { id: 'dark', file: 'screens/rh-result-dark.webp' },
+];
+
+export const repoHealthStack = [
+  'TypeScript',
+  'Node.js',
+  'Fastify',
+  'PostgreSQL',
+  'React',
+  'Vite',
+  'Docker',
+  'Vitest',
+  'Playwright',
+  'GitHub Actions',
 ];
 
 export const medStack = ['React', 'React Router', 'Bootstrap', 'Vite', 'Node.js', 'Express', 'MongoDB', 'JWT'];
