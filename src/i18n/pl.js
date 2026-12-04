@@ -61,7 +61,7 @@ export default {
     title: 'O mnie',
     text: 'W 2026 roku ukończyłem studia licencjackie z Informatyki i kontynuuję naukę na magisterskich. Równolegle uczę się na kursie Full-Stack w GoIT. Chcę dołączyć do zespołu, w którym będę mógł uczyć się od bardziej doświadczonych programistów.',
     languagesTitle: 'Języki',
-    languages: 'ukraiński i rosyjski (ojczyste), polski (B2)',
+    languages: 'ukraiński (ojczysty), polski (B2), angielski (A1)',
     educationTitle: 'Edukacja',
     now: 'obecnie',
     master: { name: 'KUL, Informatyka, studia magisterskie', text: 'Obecne studia w Lublinie.' },

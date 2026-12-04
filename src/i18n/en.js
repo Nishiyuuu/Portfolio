@@ -61,7 +61,7 @@ export default {
     title: 'About me',
     text: 'I finished my bachelor degree in Computer Science in 2026 and continue with a master degree. Alongside university I take the Full-Stack course at GoIT. I want to join a team where I can learn from more experienced developers.',
     languagesTitle: 'Spoken languages',
-    languages: 'Ukrainian and Russian (native), Polish (B2)',
+    languages: 'Ukrainian (native), Polish (B2), English (A1)',
     educationTitle: 'Education',
     now: 'now',
     master: { name: 'KUL, Computer Science, master degree', text: 'Current studies in Lublin.' },
