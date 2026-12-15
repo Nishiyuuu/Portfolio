@@ -1,21 +1,65 @@
-import { asset, certificates } from '../data.js';
+import { asset, certificates, education, learning, links } from '../data.js';
+import Tags from './Tags.jsx';
 
 export default function About({ t }) {
   const texts = t.about;
-  const education = [
-    { id: 'master', years: `2026 – ${texts.now}` },
-    { id: 'bachelor', years: '2023 – 2026' },
-    { id: 'goit', years: `2024 – ${texts.now}` },
-  ];
 
   return (
-    <section className="section tinted" id="about">
+    <section className="section band" id="about">
       <div className="container about">
-        <div>
+        <div className="about-main">
           <h2>{texts.title}</h2>
-          <p>{texts.text}</p>
+          <p className="about-lead">{texts.text}</p>
+
+          <h3>{texts.careTitle}</h3>
+          <ul className="care">
+            {texts.care.map((item) => (
+              <li key={item.title}>
+                <strong>{item.title}</strong>
+                <span>{item.text}</span>
+              </li>
+            ))}
+          </ul>
+
+          <h3>{texts.learningTitle}</h3>
+          <Tags items={learning} />
+
           <h3>{texts.languagesTitle}</h3>
           <p>{texts.languages}</p>
+        </div>
+
+        <div className="about-education">
+          <h2>{texts.educationTitle}</h2>
+          <ol className="timeline">
+            {education.map((item) => {
+              const entry = texts[item.id];
+              return (
+                <li key={item.id}>
+                  <h3>{entry.name}</h3>
+                  <p className="years muted">
+                    {item.from} – {item.to ?? texts.now}
+                    <span>{entry.place}</span>
+                  </p>
+                  <p>{entry.text}</p>
+                  <ul className="points">
+                    {entry.points.map((point) => (
+                      <li key={point}>{point}</li>
+                    ))}
+                  </ul>
+                  {item.projects.length > 0 && (
+                    <p className="entry-links">
+                      {item.projects.map((id) => (
+                        <a key={id} href={`#project-${id}`}>
+                          {t.projects[id].title}
+                        </a>
+                      ))}
+                    </p>
+                  )}
+                </li>
+              );
+            })}
+          </ol>
+
           <h3>{texts.certificatesTitle}</h3>
           <ul className="certificates">
             {certificates.map((certificate) => (
@@ -27,19 +71,10 @@ export default function About({ t }) {
               </li>
             ))}
           </ul>
-        </div>
-
-        <div>
-          <h2>{texts.educationTitle}</h2>
-          <ol className="timeline">
-            {education.map((item) => (
-              <li key={item.id}>
-                <h3>{texts[item.id].name}</h3>
-                <p className="muted">{item.years}</p>
-                <p>{texts[item.id].text}</p>
-              </li>
-            ))}
-          </ol>
+          <p className="documents">
+            {texts.documents}{' '}
+            <a href={`mailto:${links.email}?subject=${encodeURIComponent(texts.documentsSubject)}`}>{texts.documentsLink}</a>
+          </p>
         </div>
       </div>
     </section>

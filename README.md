@@ -8,7 +8,8 @@ One page built with React and Vite, with plain CSS. No external scripts, fonts o
 
 - Polish, English and Ukrainian, chosen from the browser language and remembered
 - Light and dark theme that follows the system setting until you switch it
-- Screenshot viewers for the featured projects (with made-up demo data)
+- Projects shown in browser-like frames, each with a live demo and screenshot viewer (made-up demo data)
+- Fonts (Geologica and Onest) are served from the site itself
 - Content Security Policy in the production build
 - Tests with Vitest and automatic deployment with GitHub Actions
 

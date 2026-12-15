@@ -17,9 +17,9 @@ export default function Contact({ t }) {
   }
 
   return (
-    <section className="section container center" id="contact">
+    <section className="section container contact" id="contact">
       <h2>{texts.title}</h2>
-      <p>{texts.text}</p>
+      <p className="lead">{texts.text}</p>
       <p className="email">
         <a href={`mailto:${links.email}`}>{links.email}</a>
       </p>
@@ -37,7 +37,7 @@ export default function Contact({ t }) {
           GitHub
         </ExternalLink>
       </div>
-      <p className="muted status" role="status">
+      <p className="muted status-text" role="status">
         {status === 'copied' && texts.copied}
         {status === 'failed' && texts.copyFailed}
       </p>
