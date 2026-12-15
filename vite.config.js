@@ -7,6 +7,7 @@ const csp = [
   "default-src 'self'",
   "script-src 'self'",
   "style-src 'self'",
+  "font-src 'self'",
   "img-src 'self' data:",
   "object-src 'none'",
   "base-uri 'self'",
@@ -28,5 +29,7 @@ const addCsp = {
 export default defineConfig({
   // GitHub Pages serves this repository from /Portfolio/
   base: '/Portfolio/',
+  // The page policy allows fonts only from its own address, so small files must not become data: URLs.
+  build: { assetsInlineLimit: 0 },
   plugins: [react(), addCsp],
 });
